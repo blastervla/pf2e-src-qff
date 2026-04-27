@@ -1,0 +1,46 @@
+{
+  "resources": [
+    {
+      "id": "ex_mendevian_crusader__qff0_",
+      "name": "Ex-Mendevian Crusader",
+      "path": "resources/background_ex_mendevian_crusader_qff0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "songsinger_in_training__qff0_",
+      "name": "Songsinger in Training",
+      "path": "resources/background_songsinger_in_training_qff0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "mammoth_herder__qff0_",
+      "name": "Mammoth Herder",
+      "path": "resources/background_mammoth_herder_qff0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "northland_forager__qff0_",
+      "name": "Northland Forager",
+      "path": "resources/background_northland_forager_qff0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "qff0",
+      "name": "source_qff0",
+      "path": "resources/source_source_qff0.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "megafauna_hunter__qff0_",
+      "name": "Megafauna Hunter",
+      "path": "resources/background_megafauna_hunter_qff0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    },
+    {
+      "id": "broken_tusk_recruiter__qff0_",
+      "name": "Broken Tusk Recruiter",
+      "path": "resources/background_broken_tusk_recruiter_qff0.rpg",
+      "updated_at": "2026-04-20T18:19:55.187383"
+    }
+  ]
+}

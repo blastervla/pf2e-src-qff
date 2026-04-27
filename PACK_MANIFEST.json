@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-qff",
+    "title": "PF2e Source Bundle: QFF",
+    "description": "PF2e source-series bundle for Quest for the Frozen Flame Player's Guide.",
+    "sources": [
+      "qff0"
+    ]
+  },
+  "counts": {
+    "resource_instances": 6,
+    "source_instances": 1
+  }
+}
